@@ -1,0 +1,20 @@
+{
+  "name": "dsh-math",
+  "version": "0.1.0",
+  "description": "Scientific computing toolkit for DeepSeek Harness: numeric, matrix, units, statistics, plus symbolic calculus (CAS).",
+  "type": "module",
+  "main": "index.js",
+  "files": ["index.js", "cordis.patch.yml"],
+  "keywords": ["dsh", "dsh-plugin", "math", "cas", "mathjs", "algebrite"],
+  "license": "MIT",
+  "dependencies": {
+    "mathjs": "^15.2.0",
+    "algebrite": "^1.4.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": ">=0.0.1-rc.1 <0.1.0 || >=0.1.0-rc.1 <0.2.0-0"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" }
+  }
+}
